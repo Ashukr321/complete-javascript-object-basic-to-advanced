@@ -1,0 +1,26 @@
+{
+  "name": "javascript-objects-zero-to-advanced",
+  "version": "1.0.0",
+  "description": "Hands-on learning and practice repo for mastering JavaScript objects, from absolute beginner to advanced.",
+  "type": "commonjs",
+  "scripts": {
+    "l1": "node 01-object-creation-and-memory/examples.js",
+    "l1:test": "node 01-object-creation-and-memory/practice.js",
+    "l2": "node 02-properties-and-descriptors/examples.js",
+    "l2:test": "node 02-properties-and-descriptors/practice.js",
+    "l3": "node 03-prototype-and-inheritance/examples.js",
+    "l3:test": "node 03-prototype-and-inheritance/practice.js",
+    "l4": "node 04-object-destructuring/examples.js",
+    "l4:test": "node 04-object-destructuring/practice.js",
+    "l5": "node 05-copying-and-merging/examples.js",
+    "l5:test": "node 05-copying-and-merging/practice.js",
+    "l6": "node 06-iterating-objects/examples.js",
+    "l6:test": "node 06-iterating-objects/practice.js",
+    "l7": "node 07-object-immutability/examples.js",
+    "l7:test": "node 07-object-immutability/practice.js",
+    "l8": "node 08-advanced-patterns-and-this/examples.js",
+    "l8:test": "node 08-advanced-patterns-and-this/practice.js"
+  },
+  "keywords": ["javascript", "objects", "learning", "practice", "interview", "destructuring"],
+  "license": "MIT"
+}
